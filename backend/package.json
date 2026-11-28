@@ -36,7 +36,7 @@
   "dependencies": {
     "@prisma/adapter-pg": "^7.10.1",
     "@prisma/client": "^7.10.1",
-    "@upstash/redis": "^1.41.0",
+    "@upstash/redis": "^1.41.1",
     "argon2": "^0.45.2",
     "fontkit": "^2.0.4",
     "jose": "^6.2.18",
